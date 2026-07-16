@@ -73,6 +73,9 @@ Create a local `.env` file for API keys:
 ```bash
 OPENAI_API_KEY=
 TOGETHER_API_KEY=
+MISTRAL_API_KEY=
+XAI_API_KEY=
+DEEPSEEK_API_KEY=
 ```
 
 `.env` is ignored by git.
@@ -144,7 +147,12 @@ SafeAlert uses OpenAI-compatible chat-completions APIs.
 Reference modules are included for:
 
 - `gpt-4o-mini` through OpenAI.
-- `llama-3.1-8b` through Together AI.
+- `llama-3.3-70b` through Together AI.
+- `google/gemma-4-31B-it` through Together AI.
+- `Qwen/Qwen2.5-7B-Instruct-Turbo` through Together AI.
+- `deepseek-chat` through DeepSeek.
+- `mistral-small-latest` through Mistral.
+- `grok-3-mini` through xAI.
 
 The Streamlit app also allows the user to enter a provider, base URL, API key, and model string.
 

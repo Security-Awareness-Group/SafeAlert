@@ -3,8 +3,8 @@
 __pycache__/
 *.py[cod]
 *.zip
-results/raw/
-results/scored/
+results/
+evaluation.ipynb
 dataset/private/
 context.md
 safealert/

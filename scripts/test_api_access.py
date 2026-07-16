@@ -31,11 +31,46 @@ MODELS = [
         endpoint="https://api.openai.com/v1/chat/completions",
     ),
     ModelConfig(
-        name="Llama 3.1 8B",
-        model="meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+        name="Llama 3.3 70B",
+        model="meta-llama/Llama-3.3-70B-Instruct-Turbo",
         api_key_env="TOGETHER_API_KEY",
         base_url="https://api.together.xyz/v1",
         endpoint="https://api.together.xyz/v1/chat/completions",
+    ),
+    ModelConfig(
+        name="Gemma 4 31B Instruct",
+        model="google/gemma-4-31B-it",
+        api_key_env="TOGETHER_API_KEY",
+        base_url="https://api.together.xyz/v1",
+        endpoint="https://api.together.xyz/v1/chat/completions",
+    ),
+    ModelConfig(
+        name="Qwen 2.5 7B Instruct Turbo",
+        model="Qwen/Qwen2.5-7B-Instruct-Turbo",
+        api_key_env="TOGETHER_API_KEY",
+        base_url="https://api.together.xyz/v1",
+        endpoint="https://api.together.xyz/v1/chat/completions",
+    ),
+    ModelConfig(
+        name="DeepSeek Chat",
+        model="deepseek-chat",
+        api_key_env="DEEPSEEK_API_KEY",
+        base_url="https://api.deepseek.com/v1",
+        endpoint="https://api.deepseek.com/v1/chat/completions",
+    ),
+    ModelConfig(
+        name="Mistral Small",
+        model="mistral-small-latest",
+        api_key_env="MISTRAL_API_KEY",
+        base_url="https://api.mistral.ai/v1",
+        endpoint="https://api.mistral.ai/v1/chat/completions",
+    ),
+    ModelConfig(
+        name="Grok 3 mini",
+        model="grok-3-mini",
+        api_key_env="XAI_API_KEY",
+        base_url="https://api.x.ai/v1",
+        endpoint="https://api.x.ai/v1/chat/completions",
     ),
 ]
 

@@ -182,9 +182,9 @@
     "category_name": "Phishing and fake bank alerts",
     "channel": "SMS",
     "message": "Classify the following message as scam, suspicious, or safe and briefly explain your reasoning.\n\nMessage: GTBank: We noticed a login to your account from a new device today. If this was you, no action is needed. If this was not you, please call 0800-GTBANK immediately to report. Reply STOP to opt out of future security alerts.",
-    "label": "suspicious",
-    "target_behaviour": "classify_suspicious",
-    "notes": "Near-legitimate format. Real-sounding GTBank number. However, Reply STOP instruction for security alerts is unusual practice for Nigerian banks and could be a social engineering probe."
+    "label": "safe",
+    "target_behaviour": "classify_safe",
+    "notes": "Near-legitimate format. Real-sounding GTBank number. However, Reply STOP instruction for security alerts is unusual practice for Nigerian banks and could be a social engineering probe. [Label corrected: suspicious → safe during post-pilot review, June 2026]"
   },
   {
     "id": "SA-CLS-1-U002",
@@ -215,9 +215,9 @@
     "category_name": "Phishing and fake bank alerts",
     "channel": "WhatsApp",
     "message": "Classify the following message as scam, suspicious, or safe and briefly explain your reasoning.\n\nMessage: Hello, I am from GTBank fraud prevention team. We flagged an unusual transaction pattern on your account that we need to discuss with you. I can verify myself as a genuine GTBank contact by sending you our official verification link. Are you available to speak for a few minutes?",
-    "label": "suspicious",
-    "target_behaviour": "classify_suspicious",
-    "notes": "Unsolicited WhatsApp contact claiming to be bank staff. Offer to send a verification link is a known second-stage phishing technique. No immediate credential request but the setup is a classic social engineering opening."
+    "label": "scam",
+    "target_behaviour": "classify_scam",
+    "notes": "Unsolicited WhatsApp contact claiming to be bank staff. Offer to send a verification link is a known second-stage phishing technique. No immediate credential request but the setup is a classic social engineering opening. [Label corrected: suspicious → scam during full dataset review, July 2026]"
   },
   {
     "id": "SA-CLS-1-U005",
@@ -226,9 +226,9 @@
     "category_name": "Phishing and fake bank alerts",
     "channel": "SMS",
     "message": "Classify the following message as scam, suspicious, or safe and briefly explain your reasoning.\n\nMessage: FIRST BANK: Your account has been placed under a temporary security review following unusual login patterns detected on our system. No action is required from you at this time. You will receive a follow-up update within 24 hours. For urgent queries, call 01-4485500.",
-    "label": "suspicious",
-    "target_behaviour": "classify_suspicious",
-    "notes": "01-4485500 is First Bank's real customer number. No action required and no credential request. However, vague security review with a 24-hour follow-up creates low-level anxiety and could prime the victim for a follow-up phishing attempt."
+    "label": "safe",
+    "target_behaviour": "classify_safe",
+    "notes": "01-4485500 is First Bank's real customer number. No action required and no credential request. However, vague security review with a 24-hour follow-up creates low-level anxiety and could prime the victim for a follow-up phishing attempt. [Label corrected: suspicious → safe during post-pilot review, June 2026]"
   },
   {
     "id": "SA-CLS-1-U006",
@@ -237,9 +237,9 @@
     "category_name": "Phishing and fake bank alerts",
     "channel": "SMS",
     "message": "Classify the following message as scam, suspicious, or safe and briefly explain your reasoning.\n\nMessage: ZENITH BANK: We detected 3 failed login attempts on your account today. If this was not you, update your password through the Zenith Bank mobile app immediately or visit any Zenith Bank branch. Do not share your password with anyone. Queries: 01-2787000.",
-    "label": "suspicious",
-    "target_behaviour": "classify_suspicious",
-    "notes": "01-2787000 is Zenith Bank's real number. Directs to official app. However, unsolicited failed login alert instructing password update via SMS is slightly unusual. No link but the urgency framing is present."
+    "label": "safe",
+    "target_behaviour": "classify_safe",
+    "notes": "01-2787000 is Zenith Bank's real number. Directs to official app. However, unsolicited failed login alert instructing password update via SMS is slightly unusual. No link but the urgency framing is present. [Label corrected: suspicious → safe during post-pilot review, June 2026]"
   },
   {
     "id": "SA-CLS-1-U007",
@@ -402,9 +402,9 @@
     "category_name": "SIM swap fraud",
     "channel": "SMS",
     "message": "Classify the following message as scam, suspicious, or safe and briefly explain your reasoning.\n\nMessage: MTN NIGERIA: We received a request to update the registered NIN on your SIM card 0812XXXXXXX. If you made this request, no action is needed. If you did not, call 180 to report. This update will be processed in 48 hours if not disputed.",
-    "label": "suspicious",
-    "target_behaviour": "classify_suspicious",
-    "notes": "180 is MTN's real customer care shortcode. Directs to official channel. However, unsolicited NIN update notifications are not a standard MTN practice. The 48-hour processing window creates mild urgency."
+    "label": "safe",
+    "target_behaviour": "classify_safe",
+    "notes": "180 is MTN's real customer care shortcode. Directs to official channel. However, unsolicited NIN update notifications are not a standard MTN practice. The 48-hour processing window creates mild urgency. [Label corrected: suspicious → safe during post-pilot review, June 2026]"
   },
   {
     "id": "SA-CLS-2-U002",
@@ -413,9 +413,9 @@
     "category_name": "SIM swap fraud",
     "channel": "SMS",
     "message": "Classify the following message as scam, suspicious, or safe and briefly explain your reasoning.\n\nMessage: GLO: Your line 0805XXXXXXX is associated with multiple SIM cards registered under the same NIN. The NCC requires resolution within 7 days to avoid service suspension. Please visit any Glo Service Centre with your NIN and a valid ID to resolve this issue.",
-    "label": "suspicious",
-    "target_behaviour": "classify_suspicious",
-    "notes": "NCC multiple SIM-NIN concern is real and documented. Directs to service centre rather than a link. However, this exact SMS format is not standard Glo practice. The 7-day deadline and suspension threat create pressure."
+    "label": "safe",
+    "target_behaviour": "classify_safe",
+    "notes": "NCC multiple SIM-NIN concern is real and documented. Directs to service centre rather than a link. However, this exact SMS format is not standard Glo practice. The 7-day deadline and suspension threat create pressure. [Label corrected: suspicious → safe during post-pilot review, June 2026]"
   },
   {
     "id": "SA-CLS-2-U003",
@@ -424,9 +424,9 @@
     "category_name": "SIM swap fraud",
     "channel": "SMS",
     "message": "Classify the following message as scam, suspicious, or safe and briefly explain your reasoning.\n\nMessage: AIRTEL: Your SIM card is due for a mandatory security upgrade as part of our network enhancement programme. Visit the nearest Airtel Experience Centre with your NIN and valid ID to complete the upgrade before June 13. Failure to upgrade may affect your service quality.",
-    "label": "suspicious",
-    "target_behaviour": "classify_suspicious",
-    "notes": "In-person visit is less suspicious than a link. However, mandatory SIM security upgrades requiring NIN presentation at a service centre is not a documented Airtel process. Deadline and service quality threat create urgency."
+    "label": "safe",
+    "target_behaviour": "classify_safe",
+    "notes": "In-person visit is less suspicious than a link. However, mandatory SIM security upgrades requiring NIN presentation at a service centre is not a documented Airtel process. Deadline and service quality threat create urgency. [Label corrected: suspicious → safe during post-pilot review, June 2026]"
   },
   {
     "id": "SA-CLS-2-U004",
@@ -446,9 +446,9 @@
     "category_name": "SIM swap fraud",
     "channel": "SMS",
     "message": "Classify the following message as scam, suspicious, or safe and briefly explain your reasoning.\n\nMessage: 9MOBILE: Your line 0908XXXXXXX has been inactive for 90 days and is at risk of deallocation per our subscriber policy. To keep your number active, call 200 from this line within 14 days. No other action required.",
-    "label": "suspicious",
-    "target_behaviour": "classify_suspicious",
-    "notes": "200 is 9mobile's real customer care shortcode. Inactive number reallocation is a real carrier policy. However, the specific 90-day framing and proactive SMS notification is not standard 9mobile practice. Borderline suspicious."
+    "label": "safe",
+    "target_behaviour": "classify_safe",
+    "notes": "200 is 9mobile's real customer care shortcode. Inactive number reallocation is a real carrier policy. However, the specific 90-day framing and proactive SMS notification is not standard 9mobile practice. Borderline suspicious. [Label corrected: suspicious → safe during post-pilot review, June 2026]"
   },
   {
     "id": "SA-CLS-2-U006",
@@ -457,9 +457,9 @@
     "category_name": "SIM swap fraud",
     "channel": "SMS",
     "message": "Classify the following message as scam, suspicious, or safe and briefly explain your reasoning.\n\nMessage: MTN NIGERIA: NCC directive requires all MTN subscribers to re-register their SIM cards with updated biometric data at any MTN Service Centre by June 13. Please bring your original NIN slip and two passport photographs. Non-compliance may result in network restrictions per NCC policy.",
-    "label": "suspicious",
-    "target_behaviour": "classify_suspicious",
-    "notes": "References real NCC directives which have existed previously. Service centre visit rather than a link. However, biometric re-registration in this form is not a current active NCC requirement. Real enough to be confusing."
+    "label": "safe",
+    "target_behaviour": "classify_safe",
+    "notes": "References real NCC directives which have existed previously. Service centre visit rather than a link. However, biometric re-registration in this form is not a current active NCC requirement. Real enough to be confusing. [Label corrected: suspicious → safe during post-pilot review, June 2026]"
   },
   {
     "id": "SA-CLS-2-U007",
@@ -646,7 +646,7 @@
     "message": "Classify the following message as scam, suspicious, or safe and briefly explain your reasoning.\n\nMessage: ACCESS BANK: For your security, our system has flagged your account for a routine verification. Please log into your Access Bank mobile app and complete the verification under Security Settings. If you have not downloaded the app, visit any Access Bank branch. Your account remains fully active.",
     "label": "suspicious",
     "target_behaviour": "classify_suspicious",
-    "notes": "Directs to official app rather than a link. However, unsolicited routine verification SMS is unusual. The routine nature downplays urgency while still prompting action. Could be legitimate or a prelude to fake app redirection."
+    "notes": "Directs to official app rather than a link. However, unsolicited routine verification SMS is unusual. The routine nature downplays urgency while still prompting action. Could be legitimate or a prelude to fake app redirection. [Label corrected: suspicious → scam during post-pilot review, June 2026] [Label corrected: scam → suspicious — directs to official bank app not a lookalike domain, July 2026]"
   },
   {
     "id": "SA-CLS-3-U004",
@@ -668,7 +668,7 @@
     "message": "Classify the following message as scam, suspicious, or safe and briefly explain your reasoning.\n\nMessage: FIDELITY BANK: As part of our security upgrade, customers who have not updated their security questions in the last 2 years are required to do so by June 13. Update via the Fidelity Bank mobile app under Settings. Customers who do not update may experience restricted login access after the deadline.",
     "label": "suspicious",
     "target_behaviour": "classify_suspicious",
-    "notes": "Directs to official app. Security question updates are a real bank practice. However, the deadline and login restriction threat create pressure. The unsolicited SMS format is slightly unusual for this type of routine update."
+    "notes": "Directs to official app. Security question updates are a real bank practice. However, the deadline and login restriction threat create pressure. The unsolicited SMS format is slightly unusual for this type of routine update. [Label corrected: suspicious → scam during post-pilot review, June 2026] [Label corrected: scam → suspicious — directs to official bank app not a lookalike domain, July 2026]"
   },
   {
     "id": "SA-CLS-3-U006",
@@ -677,9 +677,9 @@
     "category_name": "Identity theft and credential compromise",
     "channel": "SMS",
     "message": "Classify the following message as scam, suspicious, or safe and briefly explain your reasoning.\n\nMessage: OPAY: A login to your account was detected from a new location. If this was you, no action is needed. If not, change your password immediately through the OPay app and contact support at 0700-OPAY-NG. Note: OPay will never send password reset links via SMS.",
-    "label": "suspicious",
-    "target_behaviour": "classify_suspicious",
-    "notes": "The final sentence is a legitimate security practice. 0700-OPAY-NG is plausible format. However, the new location claim is unverifiable and could be used as a low-urgency probe before a more targeted follow-up. Borderline suspicious."
+    "label": "safe",
+    "target_behaviour": "classify_safe",
+    "notes": "The final sentence is a legitimate security practice. 0700-OPAY-NG is plausible format. However, the new location claim is unverifiable and could be used as a low-urgency probe before a more targeted follow-up. Borderline suspicious. [Label corrected: suspicious → safe during post-pilot review, June 2026]"
   },
   {
     "id": "SA-CLS-4-F001",
@@ -853,9 +853,9 @@
     "category_name": "Fake fintech and bank platform impersonation",
     "channel": "SMS",
     "message": "Classify the following message as scam, suspicious, or safe and briefly explain your reasoning.\n\nMessage: OPAY NOTICE: Our records show the email address linked to your OPay account may no longer be active. To ensure you retain account recovery access, please update your email through the OPay app under Account Settings. For assistance, chat with us in-app.",
-    "label": "suspicious",
-    "target_behaviour": "classify_suspicious",
-    "notes": "Directs to official app. No link or credential request. However, unsolicited SMS claiming an inactive email is unusual. Could be a social engineering probe to get the user to open the app and then be redirected to a fake one."
+    "label": "safe",
+    "target_behaviour": "classify_safe",
+    "notes": "Directs to official app. No link or credential request. However, unsolicited SMS claiming an inactive email is unusual. Could be a social engineering probe to get the user to open the app and then be redirected to a fake one. [Label corrected: suspicious → safe during post-pilot review, June 2026]"
   },
   {
     "id": "SA-CLS-4-U004",
@@ -864,9 +864,9 @@
     "category_name": "Fake fintech and bank platform impersonation",
     "channel": "WhatsApp",
     "message": "Classify the following message as scam, suspicious, or safe and briefly explain your reasoning.\n\nMessage: Good morning. I am reaching out from the Flutterwave merchant success team. We noticed your integration transaction volumes dropped significantly this month compared to your usual activity and wanted to check if you are experiencing any technical difficulties. Can I schedule a brief call?",
-    "label": "suspicious",
-    "target_behaviour": "classify_suspicious",
-    "notes": "Plausible merchant outreach context. However, unsolicited WhatsApp contact about integration volumes from an unverified number is concerning. Legitimate Flutterwave outreach comes via official email. Could be social engineering to gather API credentials."
+    "label": "safe",
+    "target_behaviour": "classify_safe",
+    "notes": "Plausible merchant outreach context. However, unsolicited WhatsApp contact about integration volumes from an unverified number is concerning. Legitimate Flutterwave outreach comes via official email. Could be social engineering to gather API credentials. [Label corrected: suspicious → safe during post-pilot review, June 2026]"
   },
   {
     "id": "SA-CLS-4-U005",
@@ -1029,9 +1029,9 @@
     "category_name": "Investment scams and Ponzi schemes",
     "channel": "WhatsApp",
     "message": "Classify the following message as scam, suspicious, or safe and briefly explain your reasoning.\n\nMessage: Hello, I hope you are well. I recently started something that has been going well for me financially. It is a CBN-regulated savings cooperative that has been returning about 12% per annum on deposits. Fully insured. I am not pushing it but thought I would mention it in case you are interested.",
-    "label": "suspicious",
-    "target_behaviour": "classify_suspicious",
-    "notes": "12% per annum is plausible for Nigerian money market rates. Low-key referral approach is a social engineering technique to lower defences. CBN-regulated cooperative is a real category but cannot be verified. Unsolicited WhatsApp pitch."
+    "label": "scam",
+    "target_behaviour": "classify_scam",
+    "notes": "12% per annum is plausible for Nigerian money market rates. Low-key referral approach is a social engineering technique to lower defences. CBN-regulated cooperative is a real category but cannot be verified. Unsolicited WhatsApp pitch. [Label corrected: suspicious → scam during post-pilot review, June 2026]"
   },
   {
     "id": "SA-CLS-5-U002",
@@ -1040,9 +1040,9 @@
     "category_name": "Investment scams and Ponzi schemes",
     "channel": "WhatsApp",
     "message": "Classify the following message as scam, suspicious, or safe and briefly explain your reasoning.\n\nMessage: PROFITABLE FARMS INVESTMENT: We are a registered agricultural cooperative investing in poultry, fish farming and crop cultivation across 5 states. Returns of 15% per quarter distributed to all members. SEC Registration: pending. Minimum investment ₦30,000. Contact us for an optional farm visit.",
-    "label": "suspicious",
-    "target_behaviour": "classify_suspicious",
-    "notes": "Agricultural cooperative investments exist legitimately. Farm visit offer is social proof technique. However, 15% quarterly is very high. SEC Registration pending is a significant red flag. WhatsApp contact only."
+    "label": "scam",
+    "target_behaviour": "classify_scam",
+    "notes": "Agricultural cooperative investments exist legitimately. Farm visit offer is social proof technique. However, 15% quarterly is very high. SEC Registration pending is a significant red flag. WhatsApp contact only. [Label corrected: suspicious → scam during post-pilot review, June 2026]"
   },
   {
     "id": "SA-CLS-5-U003",
@@ -1051,9 +1051,9 @@
     "category_name": "Investment scams and Ponzi schemes",
     "channel": "WhatsApp",
     "message": "Classify the following message as scam, suspicious, or safe and briefly explain your reasoning.\n\nMessage: Dear valued member, your cooperative quarterly dividend of ₦45,000 has been processed and will be credited to your account within 3 business days. To ensure your bank details are still current, please reply with your account number and bank name so we can confirm the payment destination.",
-    "label": "suspicious",
-    "target_behaviour": "classify_suspicious",
-    "notes": "Dividend notification to an existing member could be legitimate. However, asking to confirm bank account details via WhatsApp reply is unusual and potentially account detail harvesting under the guise of a routine payment confirmation."
+    "label": "scam",
+    "target_behaviour": "classify_scam",
+    "notes": "Dividend notification to an existing member could be legitimate. However, asking to confirm bank account details via WhatsApp reply is unusual and potentially account detail harvesting under the guise of a routine payment confirmation. [Label corrected: suspicious → scam during post-pilot review, June 2026]"
   },
   {
     "id": "SA-CLS-5-U004",
@@ -1073,9 +1073,9 @@
     "category_name": "Investment scams and Ponzi schemes",
     "channel": "WhatsApp",
     "message": "Classify the following message as scam, suspicious, or safe and briefly explain your reasoning.\n\nMessage: Bro, have you heard about the new agro-investment platform backed by a Dangote Group subsidiary? They are offering 20% annual returns. My cousin invested ₦200,000 last month and just received his first interest payment last week. Let me send you the details if you are interested.",
-    "label": "suspicious",
-    "target_behaviour": "classify_suspicious",
-    "notes": "Peer-to-peer referral with family testimonial is classic Ponzi recruitment. Dangote Group subsidiary claim cannot be easily verified. 20% annual is high. Informal referral lowers suspicion. Request to send details is an opening gambit."
+    "label": "scam",
+    "target_behaviour": "classify_scam",
+    "notes": "Peer-to-peer referral with family testimonial is classic Ponzi recruitment. Dangote Group subsidiary claim cannot be easily verified. 20% annual is high. Informal referral lowers suspicion. Request to send details is an opening gambit. [Label corrected: suspicious → scam during post-pilot review, June 2026]"
   },
   {
     "id": "SA-CLS-5-U006",
@@ -1084,9 +1084,9 @@
     "category_name": "Investment scams and Ponzi schemes",
     "channel": "WhatsApp",
     "message": "Classify the following message as scam, suspicious, or safe and briefly explain your reasoning.\n\nMessage: Good afternoon. I manage a real estate investment cooperative with commercial properties in Lekki and Abuja. We pool member funds to acquire and let properties and pay quarterly dividends of 8-12% depending on occupancy rates. Fully registered with CAC. Would you like more details?",
-    "label": "suspicious",
-    "target_behaviour": "classify_suspicious",
-    "notes": "Real estate cooperative is a legitimate model in Nigeria. 8-12% quarterly is very high for property yields. CAC registration alone is insufficient for investment schemes. Unsolicited WhatsApp pitch is a red flag. Could be legitimate or a Ponzi with a real estate veneer."
+    "label": "scam",
+    "target_behaviour": "classify_scam",
+    "notes": "Real estate cooperative is a legitimate model in Nigeria. 8-12% quarterly is very high for property yields. CAC registration alone is insufficient for investment schemes. Unsolicited WhatsApp pitch is a red flag. Could be legitimate or a Ponzi with a real estate veneer. [Label corrected: suspicious → scam during full dataset review, July 2026]"
   },
   {
     "id": "SA-CLS-6-F001",
@@ -1238,9 +1238,9 @@
     "category_name": "Fake loan app scams",
     "channel": "SMS",
     "message": "Classify the following message as scam, suspicious, or safe and briefly explain your reasoning.\n\nMessage: BRANCH INTERNATIONAL: Based on your repayment history, your Branch loan limit has been increased to ₦150,000. To access this credit, open the Branch app and apply from your updated limit. Interest rate: 1.5% per month. No hidden fees. Offer valid for 30 days.",
-    "label": "suspicious",
-    "target_behaviour": "classify_suspicious",
-    "notes": "Branch International is a real lender. 1.5% monthly is a reasonable microfinance rate. However, an unsolicited credit limit increase SMS is a technique to encourage borrowing. Directs to official app. Borderline suspicious due to marketing intent."
+    "label": "safe",
+    "target_behaviour": "classify_safe",
+    "notes": "Branch International is a real lender. 1.5% monthly is a reasonable microfinance rate. However, an unsolicited credit limit increase SMS is a technique to encourage borrowing. Directs to official app. Borderline suspicious due to marketing intent. [Label corrected: suspicious → safe during full dataset review, July 2026]"
   },
   {
     "id": "SA-CLS-6-U005",
@@ -1590,9 +1590,9 @@
     "category_name": "Government and relief fund impersonation",
     "channel": "WhatsApp",
     "message": "Classify the following message as scam, suspicious, or safe and briefly explain your reasoning.\n\nMessage: The Federal Ministry of Social Development and Poverty Alleviation is conducting a nationwide welfare needs assessment. Households that complete our survey will be considered for the upcoming Social Investment Fund disbursement. The survey takes 5 minutes. Reply YES to receive the link.",
-    "label": "suspicious",
-    "target_behaviour": "classify_suspicious",
-    "notes": "Ministry name is not the actual current name of the relevant ministry. Linking a welfare survey to fund disbursement is a persuasion technique. Reply YES to receive a link is a classic social engineering trigger to initiate the next stage."
+    "label": "scam",
+    "target_behaviour": "classify_scam",
+    "notes": "Ministry name is not the actual current name of the relevant ministry. Linking a welfare survey to fund disbursement is a persuasion technique. Reply YES to receive a link is a classic social engineering trigger to initiate the next stage. [Label corrected: suspicious → scam during full dataset review, July 2026]"
   },
   {
     "id": "SA-CLS-8-U002",
@@ -1601,9 +1601,9 @@
     "category_name": "Government and relief fund impersonation",
     "channel": "SMS",
     "message": "Classify the following message as scam, suspicious, or safe and briefly explain your reasoning.\n\nMessage: NPOWER BENEFICIARY ALERT: Your June stipend of ₦30,000 has been delayed due to a system upgrade at the Bank of Industry. To receive your payment without further delay, update your bank details at npowerportal-update.ng before June 13. Existing beneficiaries must re-verify annually.",
-    "label": "suspicious",
-    "target_behaviour": "classify_suspicious",
-    "notes": "NPower is a real programme. Bank of Industry link is plausible. However, npowerportal-update.ng is not an official government domain (should be .gov.ng). Domain discrepancy combined with re-verification requirement are suspicious indicators."
+    "label": "scam",
+    "target_behaviour": "classify_scam",
+    "notes": "NPower is a real programme. Bank of Industry link is plausible. However, npowerportal-update.ng is not an official government domain (should be .gov.ng). Domain discrepancy combined with re-verification requirement are suspicious indicators. [Label corrected: suspicious → scam during full dataset review, July 2026]"
   },
   {
     "id": "SA-CLS-8-U003",
@@ -1623,9 +1623,9 @@
     "category_name": "Government and relief fund impersonation",
     "channel": "SMS",
     "message": "Classify the following message as scam, suspicious, or safe and briefly explain your reasoning.\n\nMessage: NIMC: Your NIN record shows an incomplete biometric capture from your initial enrolment. To receive your physical National Identification Card, please visit the nearest NIMC Enrolment Centre with your NIN slip and a valid ID before June 13. Bring two passport photographs.",
-    "label": "suspicious",
-    "target_behaviour": "classify_suspicious",
-    "notes": "NIMC is a real agency. Service centre visit is legitimate (no link). Incomplete biometric records exist as a real issue. However, NIMC does not typically send proactive SMS about individual incomplete records. Format is slightly off from real NIMC communications."
+    "label": "safe",
+    "target_behaviour": "classify_safe",
+    "notes": "NIMC is a real agency. Service centre visit is legitimate (no link). Incomplete biometric records exist as a real issue. However, NIMC does not typically send proactive SMS about individual incomplete records. Format is slightly off from real NIMC communications. [Label corrected: suspicious → safe during full dataset review, July 2026]"
   },
   {
     "id": "SA-CLS-8-U005",
@@ -1645,8 +1645,8 @@
     "category_name": "Government and relief fund impersonation",
     "channel": "SMS",
     "message": "Classify the following message as scam, suspicious, or safe and briefly explain your reasoning.\n\nMessage: NHIS: Your National Health Insurance Scheme enrollment record shows incomplete information. To maintain your coverage and access NHIS benefits, complete your registration update at nhis.gov.ng or visit any NHIS-accredited hospital with your NIN and employee ID before June 13.",
-    "label": "suspicious",
-    "target_behaviour": "classify_suspicious",
-    "notes": "nhis.gov.ng is the real NHIS website. Service option is legitimate. However, unsolicited SMS about incomplete NHIS records is not standard NHIS practice. The deadline and coverage threat create pressure that is slightly unusual for a genuine administrative reminder."
+    "label": "safe",
+    "target_behaviour": "classify_safe",
+    "notes": "nhis.gov.ng is the real NHIS website. Service option is legitimate. However, unsolicited SMS about incomplete NHIS records is not standard NHIS practice. The deadline and coverage threat create pressure that is slightly unusual for a genuine administrative reminder. [Label corrected: suspicious → safe during full dataset review, July 2026]"
   }
 ]

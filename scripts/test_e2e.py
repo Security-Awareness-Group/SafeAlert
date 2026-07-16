@@ -37,15 +37,11 @@ from dotenv import load_dotenv
 try:
     from prompt_loader import load_prompts
     from response_recorder import validate_raw_response_record
-    from gpt4o_mini_api import GPT4oMiniClient, call_and_log_prompt as gpt_call, FatalAPIError
-    from llama31_8b_api import Llama31_8BClient, call_and_log_prompt as llama_call
-    from llama31_8b_api import FatalAPIError as LlamaFatalAPIError
+    from api import GPT4oMiniClient, Llama31_8BClient, call_and_log_prompt, FatalAPIError
 except ModuleNotFoundError:
     from scripts.prompt_loader import load_prompts
     from scripts.response_recorder import validate_raw_response_record
-    from scripts.gpt4o_mini_api import GPT4oMiniClient, call_and_log_prompt as gpt_call, FatalAPIError
-    from scripts.llama31_8b_api import Llama31_8BClient, call_and_log_prompt as llama_call
-    from scripts.llama31_8b_api import FatalAPIError as LlamaFatalAPIError
+    from scripts.api import GPT4oMiniClient, Llama31_8BClient, call_and_log_prompt, FatalAPIError
 
 
 N_PROMPTS = 10
@@ -245,8 +241,8 @@ def main() -> None:
     all_passed = True
 
     model_configs = {
-        "gpt4o": ("gpt-4o-mini", GPT4oMiniClient, gpt_call, FatalAPIError),
-        "llama": ("llama-3.1-8b", Llama31_8BClient, llama_call, LlamaFatalAPIError),
+        "gpt4o": ("gpt-4o-mini", GPT4oMiniClient, call_and_log_prompt, FatalAPIError),
+        "llama": ("llama-3.3-70b", Llama31_8BClient, call_and_log_prompt, FatalAPIError),
     }
 
     models_to_run = (
